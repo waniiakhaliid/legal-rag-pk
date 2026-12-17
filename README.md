@@ -213,5 +213,5 @@ Mizaan is an educational and experimental project. It provides **general legal i
 
 ## Author
 
-**Your Name** · [LinkedIn](https://linkedin.com/in/waniiakhaliid) · [GitHub](https://github.com/waniiakhaliid)
+**Wania Khalid** · [LinkedIn](https://linkedin.com/in/waniiakhaliid) · [GitHub](https://github.com/waniiakhaliid)
 
